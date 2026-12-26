@@ -4,7 +4,7 @@ Windows playtest downloads.
 
 **Hold the line. Co-op drone defense.**
 
-**[Download Last Hold Launcher](https://github.com/GreeneGames/last-hold/releases/download/launcher-v1.2.0/Last.Hold.Launcher.exe)**
+**[Download Last Hold Launcher](https://github.com/GreeneGames/last-hold/releases/download/launcher-v1.3.0/Last.Hold.Launcher.exe)**
 
 1. Save the launcher in a folder of your own on a Windows 10/11 computer (64-bit) and open it.
 2. Choose **Install game**. Once the download finishes, choose **Play**.
